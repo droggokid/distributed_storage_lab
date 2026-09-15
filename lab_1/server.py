@@ -1,6 +1,6 @@
 from socket import *
 from write_file import write_file
-from pathlib import Path
+
 import threading, sys
 
 
@@ -27,7 +27,10 @@ def handle_client(c, a):
 
                 print("Received filename: {}".format(filename))
 
-                file_path = Path(__file__).parent / "received_files" / filename
+                file_path = (
+                    "/mnt/data/skole/9. Semester/Distributed Storage/lab1/received_files/"
+                    + filename
+                )
 
                 file = open(file_path, "wb")
 
