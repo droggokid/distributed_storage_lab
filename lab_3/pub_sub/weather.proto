@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+message WeatherUpdate {
+    int32 zipcode = 1;
+    int32 temperature = 2;
+    int32 humidity = 3;
+}
+
+message WeatherRequest {
+    int32 zipcode = 1;
+}
+
+message WeatherResponse {
+    int32 zipcode = 1;
+    double average_temperature = 2;
+    double average_humidity = 3;
+}
